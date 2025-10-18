@@ -1,29 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\",
+  "WorkspaceRootPath": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\opencvroot\\barcode\\barcode\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\opencvroot\\barcode\\barcode\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\proj\\opencvroot\\barcode\\barcode\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\opencvroot\\barcode\\barcode\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}",
-      "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\opencvroot\\barcode\\barcode\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\opencvroot\\barcode\\barcode\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\proj\\opencvroot\\barcode\\barcode\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\opencvroot\\barcode\\barcode\\platforms\\ios\\info.plist||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\proj\\opencvroot\\barcode\\barcode\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\proj\\opencvroot\\barcode\\barcode\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}",
+      "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\proj\\opencvroot\\barcode\\barcode\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|c:\\users\\mehdi\\desktop\\proj\\opencvroot\\barcode\\barcode\\platforms\\ios\\info.plist||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{ECE5B9E9-4F29-45BD-9D70-A7339B6B0FC3}|Barcode\\Barcode.csproj|solutionrelative:barcode\\platforms\\ios\\info.plist||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
@@ -34,26 +34,26 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "AndroidManifest.xml",
-              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\AndroidManifest.xml",
               "RelativeDocumentMoniker": "Barcode\\Platforms\\Android\\AndroidManifest.xml",
-              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\AndroidManifest.xml",
               "RelativeToolTip": "Barcode\\Platforms\\Android\\AndroidManifest.xml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
               "WhenOpened": "2025-03-28T21:44:51.997Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml",
               "RelativeDocumentMoniker": "Barcode\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml",
               "RelativeToolTip": "Barcode\\MainPage.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
@@ -64,9 +64,9 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Info.plist",
-              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Platforms\\iOS\\Info.plist",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Platforms\\iOS\\Info.plist",
               "RelativeDocumentMoniker": "Barcode\\Platforms\\iOS\\Info.plist",
-              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Platforms\\iOS\\Info.plist",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Platforms\\iOS\\Info.plist",
               "RelativeToolTip": "Barcode\\Platforms\\iOS\\Info.plist",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
@@ -75,37 +75,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "Barcode\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\MainPage.xaml.cs",
               "RelativeToolTip": "Barcode\\MainPage.xaml.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAADwvyoAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-25T20:06:36.828Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "MainActivity.cs",
-              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\MainActivity.cs",
               "RelativeDocumentMoniker": "Barcode\\Platforms\\Android\\MainActivity.cs",
-              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Platforms\\Android\\MainActivity.cs",
               "RelativeToolTip": "Barcode\\Platforms\\Android\\MainActivity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-03-25T21:30:31.147Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\MauiProgram.cs",
               "RelativeDocumentMoniker": "Barcode\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\MauiProgram.cs",
               "RelativeToolTip": "Barcode\\MauiProgram.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

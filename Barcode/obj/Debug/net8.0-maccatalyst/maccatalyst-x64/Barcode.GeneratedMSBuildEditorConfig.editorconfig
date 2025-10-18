@@ -12,37 +12,37 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Barcode
-build_property.ProjectDir = C:\Users\Mehdi\Desktop\Opencvroot\Barcode\Barcode\
+build_property.ProjectDir = C:\Users\Mehdi\Desktop\Proj\Opencvroot\Barcode\Barcode\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Mehdi/Desktop/Opencvroot/Barcode/Barcode/App.xaml]
+[C:/Users/Mehdi/Desktop/Proj/Opencvroot/Barcode/Barcode/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Barcode.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
 build_metadata.AdditionalFiles.RelativePath = App.xaml
 
-[C:/Users/Mehdi/Desktop/Opencvroot/Barcode/Barcode/AppShell.xaml]
+[C:/Users/Mehdi/Desktop/Proj/Opencvroot/Barcode/Barcode/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Barcode.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[C:/Users/Mehdi/Desktop/Opencvroot/Barcode/Barcode/MainPage.xaml]
+[C:/Users/Mehdi/Desktop/Proj/Opencvroot/Barcode/Barcode/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Barcode.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
 build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
 
-[C:/Users/Mehdi/Desktop/Opencvroot/Barcode/Barcode/Resources/Styles/Colors.xaml]
+[C:/Users/Mehdi/Desktop/Proj/Opencvroot/Barcode/Barcode/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Barcode.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
 
-[C:/Users/Mehdi/Desktop/Opencvroot/Barcode/Barcode/Resources/Styles/Styles.xaml]
+[C:/Users/Mehdi/Desktop/Proj/Opencvroot/Barcode/Barcode/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Barcode.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml

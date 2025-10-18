@@ -44448,11 +44448,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Barcode.csproj",
+      "projectUniqueName": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Barcode.csproj",
       "projectName": "Barcode",
-      "projectPath": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\Barcode.csproj",
+      "projectPath": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\Barcode.csproj",
       "packagesPath": "C:\\Users\\Mehdi\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Mehdi\\Desktop\\Opencvroot\\Barcode\\Barcode\\obj\\",
+      "outputPath": "C:\\Users\\Mehdi\\Desktop\\Proj\\Opencvroot\\Barcode\\Barcode\\obj\\",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "fallbackFolders": [

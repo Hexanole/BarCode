@@ -55,7 +55,7 @@ namespace Barcode
 
             bool isValid = result.HasValue && result.Value;
 
-            await DisplayAlert("Résultat", isValid ? "✅ Autorisé" : "❌ Refusé", "OK");
+            await DisplayAlert("Résultat", isValid ? "Autorisé" : "Refusé", "OK");
         }
     }
 }
